@@ -1,4 +1,4 @@
-# Présentation numérique portant sur l'analyse d'un profil multimédia
+# Présentation de mon profil par Wilhene Berbiche
 ## Pourquoi j’ai choisi le programme TIM
 ## Mon profil multimédia 
 ## Mes forces 
@@ -8,6 +8,6 @@
 ## Mon premier choix de carrière ou d’études universitaires
 ## Mon deuxième choix de carrière ou d’études universitaires
 ## Conclusion
-## Style et mise en page clairs et cohérents, en lien avec votre moodboard.
-## Une transition simple entre chaque diapositive.
-## Au moins 6 images pertinentes avec sources indiquées.
+## Moodboard
+## Carte Mentale
+## Diagramme
